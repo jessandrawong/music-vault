@@ -30,7 +30,7 @@ function App() {
             id: 3,
             title: "Endless Praise",
             artist: "Planetshakers",
-            genre: "EDM",
+            genre: "Electronic",
             rating: 4,
             
         },
