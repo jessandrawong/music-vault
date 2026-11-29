@@ -1,0 +1,819 @@
+/* -------------------------------------
+   1. GENERAL PAGE SETTINGS
+------------------------------------- */
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: #fff8fc;
+
+    color: #33334d;
+}
+
+
+button,
+input,
+select {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+button {
+    cursor: pointer;
+}
+
+
+#root {
+    min-height: 100vh;
+}
+
+
+/* -------------------------------------
+   2. MAIN APPLICATION
+------------------------------------- */
+
+.app-container {
+    min-height: 100vh;
+}
+
+
+/* -------------------------------------
+   3. HEADER
+------------------------------------- */
+
+.header {
+    background-color: #ffffff;
+
+    border-bottom: 2px solid #f5d9ec;
+
+    padding: 25px 40px;
+}
+
+
+.header-content {
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+
+.brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+.brand-icon {
+    width: 55px;
+
+    height: 55px;
+
+    background-color: #f7d5ef;
+
+    color: #a94091;
+
+    border-radius: 16px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 30px;
+}
+
+
+.brand h1 {
+    margin: 0;
+
+    font-size: 30px;
+
+    color: #373653;
+}
+
+
+.brand h1 span {
+    color: #e45eb5;
+}
+
+
+.brand p {
+    margin: 5px 0 0 0;
+
+    color: #77758e;
+
+    font-size: 14px;
+}
+
+
+/* -------------------------------------
+   4. SONG COUNT
+------------------------------------- */
+
+.song-count {
+    background-color: #e0faf6;
+
+    border: 1px solid #b5eee4;
+
+    color: #218b83;
+
+    padding: 12px 20px;
+
+    border-radius: 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    font-weight: bold;
+}
+
+
+.count-icon {
+    font-size: 20px;
+}
+
+
+/* -------------------------------------
+   5. MAIN CONTENT
+------------------------------------- */
+
+.main-content {
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 35px 30px;
+}
+
+
+/* -------------------------------------
+   6. WELCOME SECTION
+------------------------------------- */
+
+.welcome-section {
+    background: linear-gradient(
+        135deg,
+        #fce5f6,
+        #d9f8f3
+    );
+
+    border-radius: 25px;
+
+    padding: 40px;
+
+    margin-bottom: 40px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    overflow: hidden;
+}
+
+
+.welcome-label {
+    color: #d34b9e;
+
+    font-weight: bold;
+
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+
+.welcome-section h2 {
+    font-size: 38px;
+
+    margin: 0 0 15px 0;
+
+    color: #393652;
+}
+
+
+.welcome-description {
+    color: #74718c;
+
+    line-height: 1.7;
+
+    max-width: 600px;
+
+    margin: 0;
+}
+
+
+.music-decoration {
+    font-size: 110px;
+
+    color: #d85ab0;
+
+    opacity: 0.5;
+
+    margin-right: 30px;
+}
+
+
+/* -------------------------------------
+   7. SECTION HEADINGS
+------------------------------------- */
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+
+.section-heading h2 {
+    font-size: 25px;
+
+    margin: 0 0 8px 0;
+}
+
+
+.section-heading p {
+    color: #85829a;
+
+    margin: 0;
+}
+
+
+/* -------------------------------------
+   8. FILTER BUTTONS
+------------------------------------- */
+
+.filter-section {
+    margin-bottom: 35px;
+}
+
+
+.filter-buttons {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 20px;
+}
+
+
+.filter-button {
+    background-color: #ffffff;
+
+    color: #5d5879;
+
+    border: 1px solid #e6d9e9;
+
+    border-radius: 30px;
+
+    padding: 12px 22px;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+}
+
+
+.filter-button:hover {
+    background-color: #fce5f6;
+
+    border-color: #e8a5d5;
+}
+
+
+.filter-button.active {
+    background-color: #e55ab5;
+
+    color: #ffffff;
+
+    border-color: #e55ab5;
+
+    box-shadow: 0 4px 10px rgba(229, 90, 181, 0.2);
+}
+
+
+/* -------------------------------------
+   9. MUSIC COLLECTION
+------------------------------------- */
+
+.collection-section {
+    margin-bottom: 40px;
+}
+
+
+.collection-heading {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+
+.collection-heading h2 {
+    font-size: 25px;
+
+    margin: 0;
+}
+
+
+.collection-heading p {
+    color: #85829a;
+
+    font-size: 14px;
+}
+
+
+/* -------------------------------------
+   10. SONG GRID
+------------------------------------- */
+
+.song-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* -------------------------------------
+   11. SONG CARD
+------------------------------------- */
+
+.song-card {
+    background-color: #ffffff;
+
+    border: 1px solid #f1ddeb;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 15px rgba(105, 80, 110, 0.08);
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+
+.song-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 25px rgba(105, 80, 110, 0.15);
+}
+
+
+/* -------------------------------------
+   12. SONG IMAGE
+------------------------------------- */
+
+.song-image {
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    display: block;
+
+    background-color: #e5f8f5;
+}
+
+
+/* -------------------------------------
+   13. SONG INFORMATION
+------------------------------------- */
+
+.song-information {
+    padding: 20px;
+}
+
+
+.song-title {
+    font-size: 18px;
+
+    color: #373653;
+
+    margin: 0 0 10px 0;
+}
+
+
+.song-artist {
+    color: #77758e;
+
+    margin: 0 0 12px 0;
+
+    font-size: 15px;
+}
+
+
+.song-genre {
+    display: inline-block;
+
+    background-color: #e0faf6;
+
+    color: #238b82;
+
+    border-radius: 20px;
+
+    padding: 7px 12px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    margin: 0 0 15px 0;
+}
+
+
+/* -------------------------------------
+   14. RATINGS
+------------------------------------- */
+
+.song-rating {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+.rating-stars {
+    color: #e7a3cf;
+
+    font-size: 20px;
+
+    letter-spacing: 2px;
+}
+
+
+.rating-number {
+    color: #77758e;
+
+    font-size: 14px;
+}
+
+
+/* -------------------------------------
+   15. EMPTY MESSAGE
+------------------------------------- */
+
+.empty-message {
+    background-color: #ffffff;
+
+    border: 2px dashed #e8cde5;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    grid-column: 1 / -1;
+}
+
+
+.empty-icon {
+    font-size: 45px;
+
+    color: #e55ab5;
+}
+
+
+.empty-message h3 {
+    margin: 15px 0 10px 0;
+}
+
+
+.empty-message p {
+    color: #85829a;
+}
+
+
+/* -------------------------------------
+   16. ADD SONG FORM
+------------------------------------- */
+
+.add-song-section {
+    background-color: #ffffff;
+
+    border: 1px solid #f1ddeb;
+
+    border-radius: 22px;
+
+    padding: 30px;
+
+    box-shadow: 0 5px 15px rgba(105, 80, 110, 0.08);
+}
+
+
+.form-heading {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+
+.add-icon {
+    width: 45px;
+
+    height: 45px;
+
+    background-color: #e4f9f5;
+
+    color: #27958a;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 25px;
+
+    font-weight: bold;
+}
+
+
+.form-heading h2 {
+    margin: 0 0 5px 0;
+
+    font-size: 23px;
+}
+
+
+.form-heading p {
+    margin: 0;
+
+    color: #85829a;
+
+    font-size: 14px;
+}
+
+
+/* -------------------------------------
+   17. FORM LAYOUT
+------------------------------------- */
+
+.add-song-section form {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+}
+
+
+.form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+
+.form-group label {
+    color: #5d5879;
+
+    font-weight: bold;
+
+    font-size: 14px;
+}
+
+
+.form-group input,
+.form-group select {
+    width: 100%;
+
+    padding: 13px;
+
+    border: 1px solid #e6d9e9;
+
+    border-radius: 10px;
+
+    background-color: #ffffff;
+
+    color: #373653;
+
+    font-size: 14px;
+
+    outline: none;
+}
+
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #e55ab5;
+
+    box-shadow: 0 0 0 3px rgba(229, 90, 181, 0.12);
+}
+
+
+.form-group input::placeholder {
+    color: #aaa5bb;
+}
+
+
+/* -------------------------------------
+   18. ADD SONG BUTTON
+------------------------------------- */
+
+.add-song-button {
+    background: linear-gradient(
+        135deg,
+        #e55ab5,
+        #36bdb0
+    );
+
+    color: #ffffff;
+
+    border: none;
+
+    border-radius: 12px;
+
+    padding: 15px 20px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 10px;
+
+    grid-column: 1 / -1;
+
+    transition: 0.2s;
+}
+
+
+.add-song-button:hover {
+    opacity: 0.9;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(80, 170, 170, 0.2);
+}
+
+
+/* -------------------------------------
+   19. FOOTER
+------------------------------------- */
+
+.footer {
+    text-align: center;
+
+    padding: 25px;
+
+    color: #85829a;
+
+    font-size: 14px;
+
+    border-top: 1px solid #f1ddeb;
+
+    background-color: #ffffff;
+}
+
+
+.footer p {
+    margin: 5px;
+}
+
+
+/* -------------------------------------
+   20. RESPONSIVE DESIGN
+------------------------------------- */
+
+
+/* Tablet screen */
+
+@media (max-width: 900px) {
+
+    .song-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* Mobile screen */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 20px;
+    }
+
+
+    .header-content {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 20px;
+    }
+
+
+    .brand h1 {
+        font-size: 25px;
+    }
+
+
+    .main-content {
+        padding: 20px;
+    }
+
+
+    .welcome-section {
+        padding: 25px;
+    }
+
+
+    .welcome-section h2 {
+        font-size: 28px;
+    }
+
+
+    .music-decoration {
+        display: none;
+    }
+
+
+    .filter-buttons {
+        gap: 8px;
+    }
+
+
+    .filter-button {
+        padding: 10px 15px;
+
+        font-size: 13px;
+    }
+
+
+    .song-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .song-image {
+        height: 220px;
+    }
+
+
+    .collection-heading {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 8px;
+    }
+
+
+    .add-song-section {
+        padding: 20px;
+    }
+
+
+    .add-song-section form {
+        grid-template-columns: 1fr;
+    }
+
+}
