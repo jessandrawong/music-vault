@@ -16,7 +16,7 @@ function App() {
             artist: "Adele",
             genre: "Pop",
             rating: 5,
-            image: "src/assets/a.jpg"
+            
         },
         {
             id: 2,
@@ -24,15 +24,15 @@ function App() {
             artist: "The Weeknd",
             genre: "R&B",
             rating: 5,
-            image: "src/assets/w.jpg"
+            
         },
         {
             id: 3,
             title: "Endless Praise",
             artist: "Planetshakers",
-            genre: "Electronic",
+            genre: "EDM",
             rating: 4,
-            image: "src/assets/ps.jpg"
+            
         },
         {
             id: 4,
@@ -40,7 +40,7 @@ function App() {
             artist: "Super Junior",
             genre: "K-pop",
             rating: 5,
-            image: "src/assets/sj.jpg"
+            
         },
         {
             id: 5,
@@ -48,7 +48,7 @@ function App() {
             artist: "Chris Tomlin",
             genre: "Pop",
             rating: 4,
-            image: "src/assets/ct.jpg"
+            
         },
         {
             id: 6,
@@ -56,7 +56,7 @@ function App() {
             artist: "Gotye",
             genre: "Indie",
             rating: 5,
-            image: "src/assets/g.jpg"
+            
         }
     ]);
 
@@ -101,7 +101,7 @@ function App() {
     // 5. Filter the songs
     // ------------------------------------
 
-    const filteredSongs = songs.filter(function (song) {
+        const filteredSongs = songs.filter(function (song) {
 
         if (selectedGenre === "All") {
 
@@ -115,6 +115,21 @@ function App() {
 
     });
 
+    {filteredSongs.map(function (song) {
+
+    return (
+
+        <Song
+            key={song.id}
+            title={song.title}
+            artist={song.artist}
+            genre={song.genre}
+            rating={song.rating}
+        />
+
+    );
+
+})}
 
     // ------------------------------------
     // 6. Add a new song
@@ -586,7 +601,7 @@ function App() {
             <footer className="footer">
 
                 <p>
-                    Made with ♡ and music.
+                    Made with Love and music.
                 </p>
 
                 <p>
